@@ -1,4 +1,4 @@
-The Monster Debugger Wiki has been set up as a tour through the different sections of the applications. In this tour we'll cover including the Monster Debugger in your application and how to use it for debugging. The chapters of this tour are:
+The Monster Debugger Wiki has been set up as a tour through the different sections of the application. In this tour we'll cover including the Monster Debugger in your application and how to use it for debugging. The chapters of this tour are:
 
 * [1. Introduction](https://github.com/demonsters/monsterdebugger/wiki/01.-Introduction)
 * [2. Quick start](https://github.com/demonsters/monsterdebugger/wiki/02.-Quick-start)
