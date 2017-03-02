@@ -14,5 +14,3 @@ The Monster Debugger Wiki has been set up as a tour through the different sectio
 * [11. The memory monitor](https://github.com/demonsters/monsterdebugger/wiki/11.-The-memory-monitor-panel)
 * [12. Breakpoints](https://github.com/demonsters/monsterdebugger/wiki/12.-Breakpoints)
 * [13. FAQ](https://github.com/demonsters/monsterdebugger/wiki/13.-FAQ)
-
-If you still have questions left after following the tour, please take a look at our FAQ.
